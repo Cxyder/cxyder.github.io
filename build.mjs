@@ -3,7 +3,7 @@ import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
 const canonical = 'EchoRelay';
-const target = 'https://cxyder.github.io/EchoRelay/?v=2';
+const target = 'https://cxyder.github.io/EchoRelay/?v=3';
 const output = '_site';
 const redirect = `<!doctype html>
 <html lang="it">
@@ -14,10 +14,10 @@ const redirect = `<!doctype html>
   <meta name="robots" content="noindex">
   <link rel="canonical" href="${target}">
   <meta http-equiv="refresh" content="0;url=${target}">
-  <title>EchoRelay · Test microfono</title>
+  <title>EchoRelay · Pannello locale</title>
   <style>body{margin:10vh 7vw;background:#0e191d;color:#f3f5f2;font:1.3rem/1.5 system-ui,sans-serif}a{color:#85e0bf}</style>
 </head>
-<body><a href="${target}">Apri il test del microfono di EchoRelay</a></body>
+<body><a href="${target}">Apri EchoRelay</a></body>
 </html>
 `;
 
