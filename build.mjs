@@ -3,7 +3,7 @@ import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
 const canonical = 'EchoRelay';
-const target = 'https://cxyder.github.io/EchoRelay/?v=3';
+const target = 'https://cxyder.github.io/EchoRelay/apri.html';
 const output = '_site';
 const redirect = `<!doctype html>
 <html lang="it">
@@ -31,7 +31,7 @@ function variants(base) {
 
 const aliases = variants(canonical);
 assert.equal(new Set(aliases).size, 511);
-assert.equal(new URL(target).pathname, '/' + canonical + '/');
+assert.equal(new URL(target).pathname, '/' + canonical + '/apri.html');
 await mkdir(output, { recursive: true });
 assert.deepEqual(await readdir(output), [], 'Use a fresh output directory');
 for (const name of aliases) {
